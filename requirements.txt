@@ -1,0 +1,4 @@
+pillow
+flask
+numpy
+scikit-learn
